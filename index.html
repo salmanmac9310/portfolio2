@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salman | Web Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Salman Mac</h1>
+        <p> Web Developer</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-img">
+                <img src="face.jpg" alt="Salman Portrait">
+            </div>
+            <div class="hero-content">
+                <h2>Hi, I'm Salman Mac</h2>
+                <p>
+                    A passionate Web Developer crafting premium digital experiences.<br>
+                    I specialize in building modern, scalable, and visually stunning websites and web apps.<br>
+                    Let's turn your ideas into reality.
+                </p>
+                <a href="#contact" class="btn">Hire Me</a>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-list">
+                <div class="skill-card">
+                    <h3>HTML5 & CSS3</h3>
+                    <p>Semantic, responsive, and accessible markup & styles.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript & TypeScript</h3>
+                    <p>Modern ES6+, frameworks, and scalable codebases.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>React & Next.js</h3>
+                    <p>High-performance SPAs and SSR web apps.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Node.js & Express</h3>
+                    <p>Robust backend APIs and server-side logic.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>UI/UX Design</h3>
+                    <p>Premium, user-centric interfaces and experiences.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Project 1">
+                    <h4>Modern Portfolio Website</h4>
+                    <p>Responsive, animated portfolio built with React and styled-components. Showcases personal branding and interactive UI.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=600&q=80" alt="Project 2">
+                    <h4>E-commerce Platform</h4>
+                    <p>Full-stack e-commerce app with Next.js, Node.js, and Stripe integration. Features product catalog, cart, and secure checkout.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=600&q=80" alt="Project 3">
+                    <h4>Premium Blog Platform</h4>
+                    <p>SEO-optimized blog with markdown support, custom CMS, and elegant design. Built with Gatsby and GraphQL.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80" alt="Project 4">
+                    <h4>Dashboard Analytics</h4>
+                    <p>Interactive dashboard for business analytics. Real-time data visualization using D3.js and Chart.js.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="face.jpg" alt="Salman About">
+                </div>
+                <div class="about-text">
+                    <p>
+                        I'm Salman, a web developer with a passion for creating premium, unique, and modern digital experiences.<br>
+                        With over 5 years of experience, I blend cutting-edge technology with elegant design to deliver solutions that stand out.<br>
+                        My approach is collaborative, detail-oriented, and focused on exceeding client expectations.<br>
+                        When I'm not coding, I enjoy photography, exploring new tech trends, and contributing to open-source projects.
+                    </p>
+                    <div class="timeline">
+                        <div class="timeline-step">10th</div>
+                        <div class="timeline-step">12th</div>
+                        <div class="timeline-step">BCA</div>
+                    </div>
+                    <a href="#projects" class="btn">View My Work</a>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-form">
+                <form>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <div>
+            &copy; 2024 Salman. All rights reserved.
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/" target="_blank" title="GitHub">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank" title="LinkedIn">LinkedIn</a>
+            <a href="mailto:salman@email.com" title="Email">Email</a>
+        </div>
+    </footer>
+</body>
+</html>
